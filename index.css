@@ -1,0 +1,102 @@
+body{
+  margin-top: 70px;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.table-container {
+  width: 80%;
+  background: scroll;
+  align-self: center;
+  align-items: center;
+}
+
+/* Styling the cards */
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  width: 80%;
+}
+.card {
+  background: #ddd;
+  width: 150px;
+  height: 75px;
+  border-radius: 5px;
+  align-items: center;
+  align-content: center;
+  padding: 2px;
+}
+
+.data {
+  align-content: center;
+  font-weight: bold;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgb(0, 0, 0, 0.1);
+}
+
+thead {
+  border-radius: 5px;
+  color: white;
+  background-color: blue;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+  font-size: 16px;
+}
+
+tbody tr {
+  background-color: #f9f9f9;
+  transition: background-color 0.3s;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+  table,
+  thead,
+  tbody,
+  th,
+  tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tbody tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    padding: 10px;
+  }
+
+  td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  td::before {
+    font-weight: bold;
+    width: 120px;
+  }
+}
